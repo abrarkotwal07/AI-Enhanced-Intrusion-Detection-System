@@ -44,13 +44,13 @@ random\_forest\_model\_4\_features.joblib
 AI-ENHANCED-INTRUSION-DETECTION/
 ├── CYBER\_PROJECT/
 │ ├── templates/
-│ │ └── index.html                                                                          # Web interface template
-│ ├── app.py                                                                                  # Flask application entry point
+│ │ └── index.html                                                                  # Web interface template
+│ ├── app.py                                                                        # Flask application entry point
 │ ├── random\_forest\_model\_4\_features.joblib      
 │ ├── web\_attacks\_balanced.csv                                                    # Preprocessed dataset
 │ ├── requirment.txt                                                                # Python dependencies
 │ ├── Untitled.ipynb                                                                # Data analysis / experimentation notebook
-│ └── README.md                                                                      # Project documentation
+│ └── README.md                                                                     # Project documentation
 ├── Documentation...            
 └── README.md 
 ```
@@ -65,7 +65,7 @@ AI-ENHANCED-INTRUSION-DETECTION/
 conda create -n cyber\_ids python=3.10
 conda activate cyber\_ids
 git clone \[https://github.com/abrarkotwal07/AI-Enhanced-Intrusion-Detection-System.git]
-cd CYBER\_PROJECT
+cd Cyber Security Project Main\_PROJECT
 pip install -r requirment.txt
 ```
 
